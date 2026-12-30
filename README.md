@@ -134,6 +134,8 @@ pip install pyinstaller
 pyinstaller --onefile --windowed --name QidiStudioProfiler main.py
 ```
 
+Релизы собираются автоматически в GitHub Actions (`.github/workflows/release.yml`) при пуше тега `v*`: готовый `QidiStudioProfiler.exe` прикладывается к GitHub Release.
+
 ## Ограничения
 
 - Создаёт профили только для **Q2** (Q1 Pro и Q2C не поддерживаются)
